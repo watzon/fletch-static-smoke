@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head><meta http-equiv="Content-Security-Policy" content="base-uri &#39;self&#39;; default-src &#39;self&#39;; form-action &#39;self&#39; https://formspree.io; img-src &#39;self&#39; data:; object-src &#39;none&#39;; script-src &#39;self&#39; &#39;sha256-ITETb2a6jln6cJ8TnzyDcArlIinBjQh0FCT6we2yWms=&#39;; style-src &#39;self&#39;">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Services · Brochure Co.</title>
+<meta name="description" content="Design, build and care plans.">
+<link rel="icon" href="/fletch-static-smoke/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/fletch-static-smoke/site.css">
+<script>
+document.addEventListener("alpine:init", () => {
+  Alpine.data("menu", () => ({ open: false, toggle() { this.open = !this.open } }))
+})
+</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Brochure Co.","url":"https://brochure.example"}</script>
+<script defer src="/fletch-static-smoke/_fletch/alpine/fletch.684282cd.js"></script><script defer src="/fletch-static-smoke/_fletch/alpine/alpine-csp.debb9698.js"></script>
+</head>
+<body>
+<header class="top" x-data="menu" :data-open="open">
+  <a class="brand" href="/fletch-static-smoke/">Brochure Co.</a>
+  <button class="menu-toggle" type="button" @click="toggle" :aria-expanded="open">Menu</button>
+  <nav class="menu"><ul><li><a href="/fletch-static-smoke/">Home</a></li><li><a href="/fletch-static-smoke/services" aria-current="page">Services</a></li><li><a href="/fletch-static-smoke/work">Our work</a></li><li><a href="/fletch-static-smoke/about">About</a></li><li><a href="/fletch-static-smoke/contact">Contact</a></li></ul></nav>
+</header>
+<main>
+<h1>Services</h1>
+<section id="design"><h2>Design</h2><p>A clear page structure and a look that fits your brand.</p></section>
+<section id="build"><h2>Build</h2><p>Hand-written HTML and CSS, exported to static files.</p></section>
+<section id="care"><h2>Care plans</h2><p>Monthly updates, uptime checks and a yearly review.</p></section>
+<p><a href="/fletch-static-smoke/work">See recent work</a></p>
+</main>
+<footer class="foot"><p>Brochure Co. · <a href="/fletch-static-smoke/contact">Get in touch</a></p></footer>
+</body>
+</html>

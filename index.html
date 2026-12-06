@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head><meta http-equiv="Content-Security-Policy" content="base-uri &#39;self&#39;; default-src &#39;self&#39;; form-action &#39;self&#39; https://formspree.io; img-src &#39;self&#39; data:; object-src &#39;none&#39;; script-src &#39;self&#39; &#39;sha256-ITETb2a6jln6cJ8TnzyDcArlIinBjQh0FCT6we2yWms=&#39;; style-src &#39;self&#39;">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brochure Co.</title>
+<meta name="description" content="Websites for small businesses that load fast and stay up.">
+<link rel="icon" href="/fletch-static-smoke/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/fletch-static-smoke/site.css">
+<script>
+document.addEventListener("alpine:init", () => {
+  Alpine.data("menu", () => ({ open: false, toggle() { this.open = !this.open } }))
+})
+</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Brochure Co.","url":"https://brochure.example"}</script>
+<script defer src="/fletch-static-smoke/_fletch/alpine/fletch.684282cd.js"></script><script defer src="/fletch-static-smoke/_fletch/alpine/alpine-csp.debb9698.js"></script>
+</head>
+<body>
+<header class="top" x-data="menu" :data-open="open">
+  <a class="brand" href="/fletch-static-smoke/">Brochure Co.</a>
+  <button class="menu-toggle" type="button" @click="toggle" :aria-expanded="open">Menu</button>
+  <nav class="menu"><ul><li><a href="/fletch-static-smoke/" aria-current="page">Home</a></li><li><a href="/fletch-static-smoke/services">Services</a></li><li><a href="/fletch-static-smoke/work">Our work</a></li><li><a href="/fletch-static-smoke/about">About</a></li><li><a href="/fletch-static-smoke/contact">Contact</a></li></ul></nav>
+</header>
+<main>
+<section class="hero">
+<h1>Websites that load fast and stay up.</h1>
+<p>We design and build small-business sites, then host them as plain files on a CDN.</p>
+<p><a class="button" href="/fletch-static-smoke/contact">Start a project</a> <a href="/fletch-static-smoke/services#care">See care plans</a></p>
+</section>
+</main>
+<footer class="foot"><p>Brochure Co. · <a href="/fletch-static-smoke/contact">Get in touch</a></p></footer>
+</body>
+</html>

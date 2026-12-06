@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head><meta http-equiv="Content-Security-Policy" content="base-uri &#39;self&#39;; default-src &#39;self&#39;; form-action &#39;self&#39; https://formspree.io; img-src &#39;self&#39; data:; object-src &#39;none&#39;; script-src &#39;self&#39; &#39;sha256-ITETb2a6jln6cJ8TnzyDcArlIinBjQh0FCT6we2yWms=&#39;; style-src &#39;self&#39;">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact · Brochure Co.</title>
+<meta name="description" content="Tell us about your project.">
+<link rel="icon" href="/fletch-static-smoke/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/fletch-static-smoke/site.css">
+<script>
+document.addEventListener("alpine:init", () => {
+  Alpine.data("menu", () => ({ open: false, toggle() { this.open = !this.open } }))
+})
+</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Brochure Co.","url":"https://brochure.example"}</script>
+<script defer src="/fletch-static-smoke/_fletch/alpine/fletch.684282cd.js"></script><script defer src="/fletch-static-smoke/_fletch/alpine/alpine-csp.debb9698.js"></script>
+</head>
+<body>
+<header class="top" x-data="menu" :data-open="open">
+  <a class="brand" href="/fletch-static-smoke/">Brochure Co.</a>
+  <button class="menu-toggle" type="button" @click="toggle" :aria-expanded="open">Menu</button>
+  <nav class="menu"><ul><li><a href="/fletch-static-smoke/">Home</a></li><li><a href="/fletch-static-smoke/services">Services</a></li><li><a href="/fletch-static-smoke/work">Our work</a></li><li><a href="/fletch-static-smoke/about">About</a></li><li><a href="/fletch-static-smoke/contact" aria-current="page">Contact</a></li></ul></nav>
+</header>
+<main>
+<h1>Contact</h1>
+<p>Tell us about your project. We reply within two working days.</p>
+<form class="contact" action="https://formspree.io/f/xbrochure" method="post">
+  <label>Name <input type="text" name="name" autocomplete="name" required></label>
+  <label>Email <input type="email" name="email" autocomplete="email" required></label>
+  <label>Message <textarea name="message" rows="5" required></textarea></label>
+  <input type="hidden" name="_subject" value="New enquiry from the website">
+  <button type="submit">Send message</button>
+</form>
+</main>
+<footer class="foot"><p>Brochure Co. · <a href="/fletch-static-smoke/contact">Get in touch</a></p></footer>
+</body>
+</html>
